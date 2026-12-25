@@ -15,7 +15,7 @@ use logic_hammer::{
 
 #[derive(Parser)]
 struct Args {
-    /// Where to store training data and checkpoints.
+    /// Where to store training logs and checkpoints.
     #[arg(long = "artifacts", default_value = "./artifacts", env)]
     artifacts: PathBuf,
 }

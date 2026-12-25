@@ -6,7 +6,7 @@ use std::path::PathBuf;
 
 #[derive(Parser)]
 struct Args {
-    /// From whence to load checkpoints.
+    /// From whence to load the trained model.
     #[arg(long = "artifacts", default_value = "./artifacts", env)]
     artifacts: PathBuf,
 }
